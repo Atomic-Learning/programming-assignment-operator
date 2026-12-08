@@ -1,4 +1,4 @@
-The assignment operator (typically `=`) is one of the most fundamental operations in programming. While it looks similar to the equals sign in mathematics, it works very differently and is worth understanding in depth.
+The assignment operator (typically `=`) is one of the most fundamental operations in programming. While it looks similar to the equals sign in mathematics, it works very differently.
 
 # Evaluation Order: Right Before Left
 
@@ -15,7 +15,7 @@ x = x * 2       // Step 1: Evaluate x * 2 (which is 10)
 
 # Assignable Locations
 
-The left-hand side of an assignment must be an <strong>assignable location</strong>—often a variable. You cannot assign to literal values or arbitrary expressions:
+The left-hand side of an assignment must be an **assignable location**—often a variable. You cannot assign to literal values or arbitrary expressions:
 
 ```
 x = 5               // ✓ Valid: x is a variable
